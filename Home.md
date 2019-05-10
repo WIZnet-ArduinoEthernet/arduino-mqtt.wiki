@@ -10,7 +10,7 @@ From [arduino-mqtt](https://github.com/256dpi/arduino-mqtt) [@2ba5912](https://g
     
     Head Branch.
 
-* [IPv6](https://github.com/Wiznet/Ethernet/tree/IPv6)
+* [IPv6](https://github.com/WIZnet-ArduinoEthernet/arduino-mqtt/wiki/IPv6)
 
     For WIZnet Ethernet Library - [IPv6 Branch](https://github.com/Wiznet/Ethernet/tree/IPv6).
 
